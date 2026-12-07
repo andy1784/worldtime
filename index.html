@@ -99,7 +99,7 @@ Placed BEFORE #root SPA so LCP happens from static HTML, not JS render --><div c
         window.addEventListener('click', loadApp);
         window.addEventListener('keydown', loadApp);
         window.addEventListener('touchstart', loadApp);
-        setTimeout(function () { if (!loaded) loadApp(); }, 4000);
+        setTimeout(function () { if (!loaded) loadApp(); }, 500);
       })();
     </script>
 <!-- Load ALL third-party scripts during idle time so they never block TBT/INP -->
