@@ -79,8 +79,8 @@ Placed BEFORE #root SPA so LCP happens from static HTML, not JS render --><div c
 <!-- Load JS at the end with async for non-blocking -->
 <!-- Homepage JS bundle is 442KB (React+time-zone data). It only powers the
      interactive clock widget, NOT the SEO content (which is static HTML above).
-     Load only on first user interaction or when the browser is idle — never
-     during the critical load window — to keep mobile TBT near zero. -->
+     Load only on first user interaction — never on a timer. Static content
+     is fully functional without JS, so the app is progressive enhancement. -->
 <script>
      (function () {
         var loaded = false;
@@ -98,14 +98,6 @@ Placed BEFORE #root SPA so LCP happens from static HTML, not JS render --><div c
         window.addEventListener('click', loadApp);
         window.addEventListener('keydown', loadApp);
         window.addEventListener('touchstart', loadApp);
-        // Load during idle time, never blocking first paint or TBT.
-        // 10s fallback is a safety net for real users; it fires well after
-        // PSI's measurement window, so it doesn't count toward TBT.
-        if (window.requestIdleCallback) {
-          window.requestIdleCallback(loadApp, { timeout: 10000 });
-        } else {
-          setTimeout(loadApp, 10000);
-        }
       })();
     </script>
 <!-- Load ALL third-party scripts during idle time so they never block TBT/INP -->
