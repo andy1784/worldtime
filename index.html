@@ -79,8 +79,8 @@ Placed BEFORE #root SPA so LCP happens from static HTML, not JS render --><div c
 <!-- Load JS at the end with async for non-blocking -->
 <!-- Homepage JS bundle is 442KB (React+time-zone data). It only powers the
      interactive clock widget, NOT the SEO content (which is static HTML above).
-     Load only on first user interaction — never on a timer. Static content
-     is fully functional without JS, so the app is progressive enhancement. -->
+     Load after a short delay so it never blocks first paint or TBT during the
+     critical load window. -->
 <script>
      (function () {
         var loaded = false;
@@ -98,6 +98,7 @@ Placed BEFORE #root SPA so LCP happens from static HTML, not JS render --><div c
         window.addEventListener('click', loadApp);
         window.addEventListener('keydown', loadApp);
         window.addEventListener('touchstart', loadApp);
+        setTimeout(function () { if (!loaded) loadApp(); }, 500);
       })();
     </script>
 <!-- Load ALL third-party scripts during idle time so they never block TBT/INP -->
