@@ -35,12 +35,14 @@
     <script type="application/ld+json">
         {"@context":"https://schema.org","@type":"WebPage","name":"World Clock & Time Zone Converter","description":"World clock with current time in 700+ cities. Time zone converter for instant conversions between any two time zones. Live clocks, DST info, meeting planner.","url":"https://worldtimessync.com/world-clock"}
         </script>
-    <script type="application/ld+json">
-        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://worldtimessync.com/"},{"@type":"ListItem","position":2,"name":"World Clock","item":"https://worldtimessync.com/world-clock"}]}
-        </script>
-        <script type="application/ld+json">
-        {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a world clock?","acceptedAnswer":{"@type":"Answer","text":"A world clock shows the current local time in multiple cities and time zones around the world simultaneously."}},{"@type":"Question","name":"How do I convert time between time zones?","acceptedAnswer":{"@type":"Answer","text":"Use the time zone converter below: select the source time zone, target time zone, and enter the time to convert. The result shows instantly with DST adjustments."}},{"@type":"Question","name":"What time zones does the converter support?","acceptedAnswer":{"@type":"Answer","text":"All IANA time zones (600+ zones including all DST rules). Search by city name or time zone abbreviation."}},{"@type":"Question","name":"Does the converter handle daylight saving time?","acceptedAnswer":{"@type":"Answer","text":"Yes, all conversions automatically account for DST transitions in both source and target time zones."}},{"@type":"Question","name":"Can I embed this world clock on my website?","acceptedAnswer":{"@type":"Answer","text":"Yes, use the embed code below to add a live world clock or time zone converter to your site."}}]}
-        </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "World Clock — Current Time in Any City | World Time Sync", "description": "Check the current local time in any city worldwide. Live clock with UTC offset, DST schedule, and major city time comparisons.", "articleSection": "Tools", "keywords": "world clock, current time, local time, time zone, world time", "wordCount": 300, "timeRequired": "PT2M", "inLanguage": "en", "author": {"@type": "Organization", "name": "World Time Sync", "url": "https://worldtimessync.com"}, "publisher": {"@type": "Organization", "name": "World Time Sync", "url": "https://worldtimessync.com", "logo": {"@type": "ImageObject", "url": "https://worldtimessync.com/logo.png", "width": 512, "height": 512}}, "datePublished": "2026-01-01", "dateModified": "2026-12-22", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://worldtimessync.com/world-clock"}, "image": "https://worldtimessync.com/og-image.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a world clock?", "acceptedAnswer": {"@type": "Answer", "text": "A world clock shows the current local time in multiple cities around the world simultaneously, accounting for different time zones and daylight saving time."}}, {"@type": "Question", "name": "How accurate is the world clock?", "acceptedAnswer": {"@type": "Answer", "text": "The world clock uses your device's time with the IANA time zone database to calculate accurate local times for any city, including DST adjustments."}}, {"@type": "Question", "name": "Can I add multiple cities to the world clock?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can add and track multiple cities on the world clock page to compare their current local times side by side."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://worldtimessync.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://worldtimessync.com/world-clock"}, {"@type": "ListItem", "position": 3, "name": "World Clock", "item": "https://worldtimessync.com/world-clock"}]}</script>
+
+
+
+    
+        
 
     <link rel="alternate" hreflang="x-default" href="https://worldtimessync.com/world-clock" />
     <link rel="alternate" hreflang="en" href="https://worldtimessync.com/world-clock" />
@@ -437,8 +439,7 @@
           ah.dataset.key = 'hB1VYWuwb1i/f1d8re7P2A';
           document.head.appendChild(ah);
         }
-        var ric = window.requestIdleCallback || function (cb) { return setTimeout(cb, 3000); };
-        ric(loadAllParties);
+        setTimeout(loadAllParties, 8000);
       })();
     </script>
 </body>
